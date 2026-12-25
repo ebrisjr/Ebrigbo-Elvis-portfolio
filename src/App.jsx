@@ -40,8 +40,8 @@ function App() {
             <p className="eyebrow">Front-end developer & data analyst</p>
             <h1>I turn ideas into <span>digital experiences.</span></h1>
             <p className="hero-copy">
-              I’m Ebris Elvis, a technology-driven creator focused on building clear, accessible
-              interfaces and turning complex data into useful insights.
+              I’m Ebrigbo Elvis, a web developer and data analyst building accessible websites
+              and turning complex data into useful insights.
             </p>
             <div className="hero-actions">
               <a className="button primary" href="#work">View my work <span aria-hidden="true">↗</span></a>
@@ -51,40 +51,57 @@ function App() {
 
           <div className="hero-portrait" aria-label="Portrait of Ebris Elvis">
             <div className="portrait-accent"></div>
-            <img src="/pic.jpg" alt="Ebris Elvis" />
+            <img src="/main.jpg" alt="Ebris Elvis" />
             <div className="portrait-label">
-              <span>Based in</span>
-              <strong>Uyo, Nigeria</strong>
+              <span>From Benue State</span>
+              <strong>Based in Uyo, Akwa Ibom State</strong>
             </div>
           </div>
         </section>
 
         <section className="about section" id="about">
           <div className="about-intro">
-            <div>
-              <p className="eyebrow">About me</p>
-              <h2>Creative thinking.<br />Practical technology.</h2>
+            <div className="about-profile-photo">
+              <img src="/main.jpg" alt="Ebrigbo Elvis Elame" />
             </div>
-            <p className="about-lead">
-              I combine design awareness, front-end development, and analytical thinking
-              to create digital work that is useful, polished, and easy to understand.
-            </p>
+            <div className="about-profile-copy">
+              <p className="eyebrow">About me</p>
+              <h2>Ebrigbo Elvis<br />Elame</h2>
+              <p className="about-lead">
+                I’m a Front-End Developer and Excel Data Analyst with a B.Sc. in Accounting
+                from the Federal University of Lafia, Nasarawa State, Nigeria. I’m passionate
+                about technology, innovation, and problem-solving.
+              </p>
+            </div>
           </div>
           <div className="about-grid">
             <div className="about-copy">
               <p>
-                Through EEE’Z-TECH, I build modern, responsive websites and help people make
-                sense of data through clear visuals and thoughtful presentation.
+                I combine technical skills and analytical thinking to build digital experiences
+                and transform data into meaningful business insights. In web development, I focus
+                on modern, responsive, user-friendly websites using HTML, CSS, JavaScript, and React.
+                I prioritize usability, accessibility, performance, and seamless interaction.
               </p>
               <p>
-                My approach is simple: understand the problem, focus on what users need,
-                and deliver a solution that feels intentional across every screen size.
+                As an Excel Data Analyst, I specialize in data cleaning and organization, advanced
+                formulas, PivotTables, data visualization, and interactive dashboards. I turn raw,
+                complex datasets into clear information that reveals patterns, highlights
+                opportunities, and supports informed decision-making.
+              </p>
+              <p>
+                I bring together the creativity of building digital products and the analytical
+                mindset needed to understand data. Technology is most valuable when it solves
+                problems and delivers measurable value, not just when it looks good.
+              </p>
+              <p>
+                I’m committed to continuous learning, professional growth, and finding innovative
+                ways to use technology and data to solve real-world challenges.
               </p>
             </div>
             <div className="about-stats" aria-label="Professional focus areas">
-              <article><strong>3</strong><span>Core disciplines</span></article>
-              <article><strong>100%</strong><span>Responsive focus</span></article>
-              <article><strong>UI/UX</strong><span>Design-minded</span></article>
+              <article><strong>B.Sc.</strong><span>Accounting · Federal University of Lafia</span></article>
+              <article><strong>Web</strong><span>HTML · CSS · JavaScript · React</span></article>
+              <article><strong>Excel</strong><span>Formulas · PivotTables · Dashboards</span></article>
             </div>
           </div>
         </section>
@@ -92,26 +109,20 @@ function App() {
         <section className="expertise section" id="expertise">
           <div className="section-heading">
             <p className="eyebrow">What I do</p>
-            <h2>Skills that solve real problems.</h2>
+            <h2>Two disciplines. Practical results.</h2>
           </div>
           <div className="service-grid">
             <article className="service-card">
               <div className="service-number">01</div>
               <h3>Front-end development</h3>
               <p>Modern, responsive, and accessible websites with engaging user experiences.</p>
-              <div className="skill-list"><span>React</span><span>JavaScript</span><span>HTML/CSS</span></div>
+              <div className="skill-list"><span>React</span><span>JavaScript</span><span>HTML</span><span>CSS</span></div>
             </article>
             <article className="service-card featured">
               <div className="service-number">02</div>
               <h3>Data analysis</h3>
               <p>Clear insights from data through cleaning, interpretation, reporting, and visualization.</p>
-              <div className="skill-list"><span>Excel</span><span>Reporting</span><span>Visualization</span></div>
-            </article>
-            <article className="service-card">
-              <div className="service-number">03</div>
-              <h3>Creative design</h3>
-              <p>Visually compelling digital work that communicates ideas and strengthens brand identity.</p>
-              <div className="skill-list"><span>UI design</span><span>Branding</span><span>Presentations</span></div>
+              <div className="skill-list"><span>Excel</span><span>Data cleaning</span><span>Reporting</span><span>Visualization</span></div>
             </article>
           </div>
         </section>
@@ -143,7 +154,7 @@ function App() {
                 featuring service packages, testimonials, courses, podcast content, and clear call-to-action flows.
               </p>
               <div className="project-tags" aria-label="Technologies">
-                <span>Responsive design</span>
+                <span>Front-end development</span>
                 <span>Business website</span>
                 <span>Online booking</span>
               </div>
@@ -167,7 +178,7 @@ function App() {
           <div className="contact-actions" aria-label="Contact options">
             <a
               className="button contact-button"
-              href="mailto:ebrigboelvis85@gmail.com?subject=Project%20enquiry"
+              href="mailto:hello@eeez-tech.com?subject=Project%20enquiry"
               aria-label="Send Ebris Elvis an email"
             >
               Email me <span aria-hidden="true">↗</span>
